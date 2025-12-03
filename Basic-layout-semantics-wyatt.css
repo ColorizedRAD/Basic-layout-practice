@@ -1,0 +1,66 @@
+body {
+    margin: 0;
+}
+
+
+#Yellow {
+    background-color: rgb(255, 255, 255);
+    width: 100%;
+    height: 20vh;
+    z-index: 5;
+    position: fixed;
+    top: 0;
+    border-style: solid;
+}
+
+#Green {
+    background-color: rgb(255, 255, 255);
+    width: 100%;
+    height: 10vh;
+    z-index: 3;
+    position: sticky;
+    top: 20vh;
+    border-style: solid;
+}
+
+#Red {
+    background-color: rgb(255, 255, 255);
+    width: 70%;
+    height: 1000px;
+    border-style: solid;
+    /* position: static; */
+
+}
+
+#Blue {
+    background-color: rgb(255, 255, 255);
+    width: 70%;
+    height: 1000px;
+    border-style: solid;
+    /* position: sticky; */
+
+}
+
+#Gray {
+    background-color: rgb(255, 255, 255);
+    width: 30%;
+    height: 2000px;
+    z-index: 1;
+    position: absolute;
+    right: 0px;
+    top: 30vh;
+    border-style: solid;
+}
+
+#Purple {
+    background-color: rgb(255, 255, 255);
+    width: 100%;
+    height: 20vh;
+    z-index: 4;
+    position: sticky;
+    bottom: 0;
+    border-style: solid;
+}
+
+
+
